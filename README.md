@@ -1,7 +1,7 @@
 ## Hola, soy Andhre 👋
 
 Estudiante de último semestre de Ingeniería en Informática en Duoc UC.
-Me gusta el desarrollo full stack y seguir aprendiendo nuevas tecnologías. Me interesa especialmente integrar IA en soluciones que resuelvan problemas reales.
+Enfocado en el desarrollo full stack, creando aplicaciones web con buenas prácticas y en constante aprendizaje de nuevas tecnologías. Me interesa especialmente integrar IA en soluciones que resuelvan problemas reales.
 
 ### Tecnologías
 
